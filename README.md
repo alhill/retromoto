@@ -1,11 +1,11 @@
 # RetroMoto GP
 
-Videojuego arcade de carreras de motos en 2D pseudo-3D (inspirado en **Super Hang-On** + **Super Monaco GP** + **GP500**), escrito en C11 con núcleo estrictamente portátil a **Sega Mega Drive / Genesis (SGDK)**.
+Videojuego arcade de carreras de motos en 2D pseudo-3D (inspirado en clásicos de Sega), escrito en C11.
 
 ## Compilación y Pruebas (Fase 1)
 
 ```bash
-make test    # Valida JSON, pureza freestanding de src/core/, stub Mega Drive y tests unitarios
+make test    # Valida JSON, pureza freestanding de src/core/ y tests unitarios
 make         # Compila ./build/retromoto (320x224 @ 60 fps, escalado pixel-perfect)
 make run     # Ejecuta el juego en PC
 ```
