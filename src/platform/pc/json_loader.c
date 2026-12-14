@@ -173,27 +173,6 @@ static bool skip_value(JsonCursor *c) {
     return parse_number(c, &d);
 }
 
-static bool parse_name_field(JsonCursor *c,
-                             char *dst,
-                             size_t dst_sz,
-                             bool *has_free,
-                             bool is_free) {
-    char tmp[64];
-    if (!parse_string(c, tmp, sizeof(tmp))) return false;
-#ifdef RM_OFFICIAL_NAMES
-    (void)has_free;
-    if (!is_free) rm_strncpy(dst, tmp, dst_sz);
-#else
-    if (is_free) {
-        rm_strncpy(dst, tmp, dst_sz);
-        *has_free = true;
-    } else if (!*has_free) {
-        rm_strncpy(dst, tmp, dst_sz);
-    }
-#endif
-    return true;
-}
-
 static bool parse_bike_obj(JsonCursor *c, RmBikeSpec *out) {
     memset(out, 0, sizeof(*out));
     if (!expect_char(c, '{')) return false;
@@ -204,7 +183,6 @@ static bool parse_bike_obj(JsonCursor *c, RmBikeSpec *out) {
     }
 
     char key[64];
-    bool has_name_free = false;
     for (;;) {
         if (!parse_string(c, key, sizeof(key))) return false;
         if (!expect_char(c, ':')) return false;
@@ -212,9 +190,7 @@ static bool parse_bike_obj(JsonCursor *c, RmBikeSpec *out) {
         if (strcmp(key, "id") == 0) {
             if (!parse_string(c, out->id, sizeof(out->id))) return false;
         } else if (strcmp(key, "name") == 0) {
-            if (!parse_name_field(c, out->name, sizeof(out->name), &has_name_free, false)) return false;
-        } else if (strcmp(key, "name_free") == 0) {
-            if (!parse_name_field(c, out->name, sizeof(out->name), &has_name_free, true)) return false;
+            if (!parse_string(c, out->name, sizeof(out->name))) return false;
         } else if (strcmp(key, "top_speed_kmh") == 0) {
             double v;
             if (!parse_number(c, &v)) return false;
@@ -358,9 +334,6 @@ static bool parse_pilot_obj(JsonCursor *c, const RmBikeSpec *bikes, uint8_t bike
     if (!expect_char(c, '{')) return false;
     char key[64];
     char bike_id[24] = {0};
-    bool has_name_free = false;
-    bool has_tag_free = false;
-    bool has_team_free = false;
 
     for (;;) {
         skip_ws(c);
@@ -373,17 +346,11 @@ static bool parse_pilot_obj(JsonCursor *c, const RmBikeSpec *bikes, uint8_t bike
         if (strcmp(key, "id") == 0) {
             if (!parse_string(c, out->id, sizeof(out->id))) return false;
         } else if (strcmp(key, "name") == 0) {
-            if (!parse_name_field(c, out->name, sizeof(out->name), &has_name_free, false)) return false;
-        } else if (strcmp(key, "name_free") == 0) {
-            if (!parse_name_field(c, out->name, sizeof(out->name), &has_name_free, true)) return false;
+            if (!parse_string(c, out->name, sizeof(out->name))) return false;
         } else if (strcmp(key, "tag") == 0) {
-            if (!parse_name_field(c, out->tag, sizeof(out->tag), &has_tag_free, false)) return false;
-        } else if (strcmp(key, "tag_free") == 0) {
-            if (!parse_name_field(c, out->tag, sizeof(out->tag), &has_tag_free, true)) return false;
+            if (!parse_string(c, out->tag, sizeof(out->tag))) return false;
         } else if (strcmp(key, "team") == 0) {
-            if (!parse_name_field(c, out->team_name, sizeof(out->team_name), &has_team_free, false)) return false;
-        } else if (strcmp(key, "team_free") == 0) {
-            if (!parse_name_field(c, out->team_name, sizeof(out->team_name), &has_team_free, true)) return false;
+            if (!parse_string(c, out->team_name, sizeof(out->team_name))) return false;
         } else if (strcmp(key, "country_code") == 0) {
             if (!parse_string(c, out->country_code, sizeof(out->country_code))) return false;
         } else if (strcmp(key, "bike_id") == 0) {
@@ -543,7 +510,6 @@ bool rm_json_load_track(const char *path,
     JsonCursor c = {text};
     bool ok = expect_char(&c, '{');
     char key[64];
-    bool has_name_free = false;
     while (ok) {
         skip_ws(&c);
         if (*c.p == '}') {
@@ -557,9 +523,7 @@ bool rm_json_load_track(const char *path,
         if (strcmp(key, "id") == 0) {
             if (!parse_string(&c, out_def->id, sizeof(out_def->id))) ok = false;
         } else if (strcmp(key, "name") == 0) {
-            if (!parse_name_field(&c, out_def->name, sizeof(out_def->name), &has_name_free, false)) ok = false;
-        } else if (strcmp(key, "name_free") == 0) {
-            if (!parse_name_field(&c, out_def->name, sizeof(out_def->name), &has_name_free, true)) ok = false;
+            if (!parse_string(&c, out_def->name, sizeof(out_def->name))) ok = false;
         } else if (strcmp(key, "gp_name") == 0) {
             if (!parse_string(&c, out_def->gp_name, sizeof(out_def->gp_name))) ok = false;
         } else if (strcmp(key, "country_code") == 0) {

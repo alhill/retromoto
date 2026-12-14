@@ -1,0 +1,222 @@
+{
+  "id": "brazil",
+  "name": "Automodro A. Sonno",
+  "gp_name": "GP DE BRASIL",
+  "country_code": "BR",
+  "lap_record": "1:18.900",
+  "real_length_m": 3835,
+  "laps_default": 3,
+  "surface": "dry",
+  "base_grip": 1.0,
+  "map_start_heading_deg": 231,
+  "segments": [
+    {
+      "label": "Reta dos Boxes",
+      "length": 60.0,
+      "curve": 0.0,
+      "slope": -0.00362,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 2",
+      "length": 8.0,
+      "curve": 0.0,
+      "slope": 0.00168,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 3",
+      "length": 160.0,
+      "curve": 0.0,
+      "slope": 0.00658,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 4 (Right)",
+      "length": 136.0,
+      "curve": 1.1443,
+      "slope": 0.01098,
+      "grip_mod": 0.98,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 5",
+      "length": 96.0,
+      "curve": 0.0,
+      "slope": 0.01448,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 6 (Right)",
+      "length": 48.0,
+      "curve": 0.4976,
+      "slope": 0.01698,
+      "grip_mod": 0.98,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 7",
+      "length": 48.0,
+      "curve": 0.0,
+      "slope": 0.01818,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 8 (Right)",
+      "length": 108.0,
+      "curve": 1.95,
+      "slope": 0.01818,
+      "grip_mod": 0.96,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 9",
+      "length": 20.0,
+      "curve": 0.0,
+      "slope": 0.01698,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 10 (Left)",
+      "length": 60.0,
+      "curve": -0.9445,
+      "slope": 0.01448,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 11",
+      "length": 56.0,
+      "curve": 0.0,
+      "slope": 0.01098,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 12 (Left)",
+      "length": 128.0,
+      "curve": -1.4015,
+      "slope": 0.00658,
+      "grip_mod": 0.96,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 13",
+      "length": 8.0,
+      "curve": 0.0,
+      "slope": 0.00168,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 14 (Right)",
+      "length": 36.0,
+      "curve": 0.8742,
+      "slope": -0.00362,
+      "grip_mod": 0.98,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 15",
+      "length": 84.0,
+      "curve": 0.0,
+      "slope": -0.00892,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 16 (Left)",
+      "length": 108.0,
+      "curve": -0.9037,
+      "slope": -0.01382,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Turn 17 (Right)",
+      "length": 96.0,
+      "curve": 1.1952,
+      "slope": -0.01822,
+      "grip_mod": 0.98,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 18",
+      "length": 32.0,
+      "curve": 0.0,
+      "slope": -0.02172,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 19",
+      "length": 4.0,
+      "curve": 0.0,
+      "slope": -0.02422,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 20",
+      "length": 8.0,
+      "curve": 0.0,
+      "slope": -0.02542,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 21",
+      "length": 8.0,
+      "curve": 0.0,
+      "slope": -0.02542,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 22",
+      "length": 24.0,
+      "curve": 0.0,
+      "slope": -0.02422,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 23",
+      "length": 8.0,
+      "curve": 0.0,
+      "slope": -0.02172,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Straight 24",
+      "length": 48.0,
+      "curve": 0.0,
+      "slope": -0.01822,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 25 (Right)",
+      "length": 96.0,
+      "curve": 1.6394,
+      "slope": -0.01382,
+      "grip_mod": 0.96,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 26",
+      "length": 200.0,
+      "curve": 0.0,
+      "slope": -0.00892,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    }
+  ]
+}

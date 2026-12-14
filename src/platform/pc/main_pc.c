@@ -8,6 +8,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <unistd.h>
+#ifdef __APPLE__
+#include <mach-o/dyld.h>
+#endif
 
 static RmSession g_session;
 static RmFramebuffer g_fb;
@@ -56,6 +60,40 @@ static void fill_demo_input(const RmSession *s, RmInputState *in) {
     }
 }
 
+static void ensure_data_cwd(const char *argv0) {
+    if (access("data/bikes.json", R_OK) == 0) {
+        return;
+    }
+    char exe_path[4096];
+    bool have_path = false;
+#ifdef __APPLE__
+    uint32_t sz = (uint32_t)sizeof(exe_path);
+    if (_NSGetExecutablePath(exe_path, &sz) == 0) {
+        have_path = true;
+    }
+#elif defined(__linux__)
+    ssize_t n = readlink("/proc/self/exe", exe_path, sizeof(exe_path) - 1u);
+    if (n > 0) {
+        exe_path[n] = '\0';
+        have_path = true;
+    }
+#endif
+    if (!have_path && argv0 != NULL && argv0[0] != '\0') {
+        snprintf(exe_path, sizeof(exe_path), "%s", argv0);
+        have_path = true;
+    }
+    if (!have_path) {
+        return;
+    }
+    char *slash = strrchr(exe_path, '/');
+    if (slash != NULL) {
+        *slash = '\0';
+        if (exe_path[0] != '\0') {
+            (void)chdir(exe_path);
+        }
+    }
+}
+
 int main(int argc, char **argv) {
     RmSessionConfig cfg;
     memset(&cfg, 0, sizeof(cfg));
@@ -92,6 +130,8 @@ int main(int argc, char **argv) {
             dump_ppm_path = argv[++i];
         }
     }
+
+    ensure_data_cwd(argc > 0 ? argv[0] : NULL);
 
     RmBikeSpec bikes[RM_MAX_BIKES];
     uint8_t bike_count = 0;

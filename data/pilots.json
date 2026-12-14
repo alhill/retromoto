@@ -1,0 +1,466 @@
+{
+  "pilots": [
+    {
+      "id": "marc_marquez",
+      "name": "M. Marcos",
+      "tag": "MRC",
+      "team": "Docuto Lonuevo",
+      "number": 93,
+      "champ_pos": 1,
+      "skill": 0.97,
+      "aggression": 0.85,
+      "bike_id": "docuto_pg26",
+      "livery_id": 0,
+      "livery_pattern": 0,
+      "colors": {
+        "primary": "#CC0000",
+        "sec1": "#FFFFFF",
+        "sec2": "#1A1A1A",
+        "sec3": "#FFCC00"
+      },
+      "is_player": true,
+      "country_code": "ES"
+    },
+    {
+      "id": "bezzecchi",
+      "name": "M. Bezeco",
+      "tag": "BZC",
+      "team": "Apricota Racing",
+      "number": 72,
+      "champ_pos": 2,
+      "skill": 0.94,
+      "aggression": 0.76,
+      "bike_id": "apricota_rsx26",
+      "livery_id": 1,
+      "livery_pattern": 1,
+      "colors": {
+        "primary": "#1A1A24",
+        "sec1": "#EE1122",
+        "sec2": "#FFFFFF",
+        "sec3": "#7722CC"
+      },
+      "is_player": false,
+      "country_code": "IT"
+    },
+    {
+      "id": "martin",
+      "name": "J. Martos",
+      "tag": "MRT",
+      "team": "Apricota Racing",
+      "number": 89,
+      "champ_pos": 3,
+      "skill": 0.93,
+      "aggression": 0.8,
+      "bike_id": "apricota_rsx26",
+      "livery_id": 1,
+      "livery_pattern": 1,
+      "colors": {
+        "primary": "#1A1A24",
+        "sec1": "#EE1122",
+        "sec2": "#FFFFFF",
+        "sec3": "#7722CC"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    },
+    {
+      "id": "acosta",
+      "name": "P. Agosto",
+      "tag": "AGS",
+      "team": "Blue Chamaleon TKM",
+      "number": 37,
+      "champ_pos": 4,
+      "skill": 0.9,
+      "aggression": 0.82,
+      "bike_id": "tkm_gp16_26",
+      "livery_id": 2,
+      "livery_pattern": 2,
+      "colors": {
+        "primary": "#FF5500",
+        "sec1": "#112255",
+        "sec2": "#FFCC00",
+        "sec3": "#FFFFFF"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    },
+    {
+      "id": "ogura",
+      "name": "O. Akura",
+      "tag": "AKU",
+      "team": "Trackhome Apr",
+      "number": 79,
+      "champ_pos": 5,
+      "skill": 0.86,
+      "aggression": 0.65,
+      "bike_id": "apricota_rsx26",
+      "livery_id": 3,
+      "livery_pattern": 3,
+      "colors": {
+        "primary": "#0088DD",
+        "sec1": "#111111",
+        "sec2": "#FFDD00",
+        "sec3": "#FFFFFF"
+      },
+      "is_player": false,
+      "country_code": "JP"
+    },
+    {
+      "id": "diggia",
+      "name": "F. Giannino",
+      "tag": "FGN",
+      "team": "Petrolina N64",
+      "number": 49,
+      "champ_pos": 6,
+      "skill": 0.85,
+      "aggression": 0.68,
+      "bike_id": "docuto_pg26",
+      "livery_id": 2,
+      "livery_pattern": 4,
+      "colors": {
+        "primary": "#EEFF00",
+        "sec1": "#FFFFFF",
+        "sec2": "#EE2211",
+        "sec3": "#1A1A1A"
+      },
+      "is_player": false,
+      "country_code": "IT"
+    },
+    {
+      "id": "raul_fernandez",
+      "name": "F. Raulez",
+      "tag": "FRZ",
+      "team": "Trackhome Apr",
+      "number": 25,
+      "champ_pos": 7,
+      "skill": 0.84,
+      "aggression": 0.66,
+      "bike_id": "apricota_rsx26",
+      "livery_id": 3,
+      "livery_pattern": 3,
+      "colors": {
+        "primary": "#0088DD",
+        "sec1": "#111111",
+        "sec2": "#FFDD00",
+        "sec3": "#FFFFFF"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    },
+    {
+      "id": "alex_marquez",
+      "name": "A. Marcos",
+      "tag": "AMR",
+      "team": "KB8 Padovini",
+      "number": 73,
+      "champ_pos": 8,
+      "skill": 0.85,
+      "aggression": 0.7,
+      "bike_id": "docuto_pg26",
+      "livery_id": 0,
+      "livery_pattern": 0,
+      "colors": {
+        "primary": "#6699CC",
+        "sec1": "#EE2222",
+        "sec2": "#FFFFFF",
+        "sec3": "#222233"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    },
+    {
+      "id": "bagnaia",
+      "name": "F. Bagnoli",
+      "tag": "BGN",
+      "team": "Docuto Lonuevo",
+      "number": 63,
+      "champ_pos": 9,
+      "skill": 0.84,
+      "aggression": 0.62,
+      "bike_id": "docuto_pg26",
+      "livery_id": 0,
+      "livery_pattern": 0,
+      "colors": {
+        "primary": "#CC0000",
+        "sec1": "#FFFFFF",
+        "sec2": "#1A1A1A",
+        "sec3": "#FFCC00"
+      },
+      "is_player": false,
+      "country_code": "IT"
+    },
+    {
+      "id": "bastianini",
+      "name": "E. Bastioni",
+      "tag": "BST",
+      "team": "TKM Tecno4",
+      "number": 23,
+      "champ_pos": 10,
+      "skill": 0.8,
+      "aggression": 0.72,
+      "bike_id": "tkm_gp16_26",
+      "livery_id": 2,
+      "livery_pattern": 2,
+      "colors": {
+        "primary": "#002266",
+        "sec1": "#FF5500",
+        "sec2": "#FFFFFF",
+        "sec3": "#CC1122"
+      },
+      "is_player": false,
+      "country_code": "IT"
+    },
+    {
+      "id": "aldeguer",
+      "name": "F. Algueró",
+      "tag": "ALG",
+      "team": "KB8 Padovini",
+      "number": 54,
+      "champ_pos": 11,
+      "skill": 0.82,
+      "aggression": 0.71,
+      "bike_id": "docuto_pg26",
+      "livery_id": 0,
+      "livery_pattern": 0,
+      "colors": {
+        "primary": "#6699CC",
+        "sec1": "#EE2222",
+        "sec2": "#FFFFFF",
+        "sec3": "#222233"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    },
+    {
+      "id": "binder",
+      "name": "B. Bindo",
+      "tag": "BND",
+      "team": "Blue Chamaleon TKM",
+      "number": 33,
+      "champ_pos": 12,
+      "skill": 0.78,
+      "aggression": 0.78,
+      "bike_id": "tkm_gp16_26",
+      "livery_id": 2,
+      "livery_pattern": 2,
+      "colors": {
+        "primary": "#FF5500",
+        "sec1": "#112255",
+        "sec2": "#FFCC00",
+        "sec3": "#FFFFFF"
+      },
+      "is_player": false,
+      "country_code": "ZA"
+    },
+    {
+      "id": "marini",
+      "name": "L. Marino",
+      "tag": "MRN",
+      "team": "Honra RCGP",
+      "number": 10,
+      "champ_pos": 13,
+      "skill": 0.76,
+      "aggression": 0.55,
+      "bike_id": "honra_rc321",
+      "livery_id": 1,
+      "livery_pattern": 1,
+      "colors": {
+        "primary": "#DD1122",
+        "sec1": "#0033AA",
+        "sec2": "#FFFFFF",
+        "sec3": "#00AA44"
+      },
+      "is_player": false,
+      "country_code": "IT"
+    },
+    {
+      "id": "quartararo",
+      "name": "F. Cuatrero",
+      "tag": "CUA",
+      "team": "Monstruo Omaha",
+      "number": 20,
+      "champ_pos": 14,
+      "skill": 0.83,
+      "aggression": 0.64,
+      "bike_id": "omaha_ym1_zz",
+      "livery_id": 3,
+      "livery_pattern": 3,
+      "colors": {
+        "primary": "#0033AA",
+        "sec1": "#111111",
+        "sec2": "#00EE33",
+        "sec3": "#FFFFFF"
+      },
+      "is_player": false,
+      "country_code": "FR"
+    },
+    {
+      "id": "moreira",
+      "name": "D. Moreras",
+      "tag": "MRR",
+      "team": "Honra Chequinell",
+      "number": 11,
+      "champ_pos": 15,
+      "skill": 0.75,
+      "aggression": 0.68,
+      "bike_id": "honra_rc321",
+      "livery_id": 1,
+      "livery_pattern": 4,
+      "colors": {
+        "primary": "#FFFFFF",
+        "sec1": "#008844",
+        "sec2": "#EE1122",
+        "sec3": "#FFCC00"
+      },
+      "is_player": false,
+      "country_code": "BR"
+    },
+    {
+      "id": "morbidelli",
+      "name": "F. Blandelli",
+      "tag": "MRB",
+      "team": "Petrolina N64",
+      "number": 21,
+      "champ_pos": 16,
+      "skill": 0.74,
+      "aggression": 0.6,
+      "bike_id": "docuto_pg26",
+      "livery_id": 2,
+      "livery_pattern": 4,
+      "colors": {
+        "primary": "#EEFF00",
+        "sec1": "#FFFFFF",
+        "sec2": "#EE2211",
+        "sec3": "#1A1A1A"
+      },
+      "is_player": false,
+      "country_code": "IT"
+    },
+    {
+      "id": "zarco",
+      "name": "J. Zerca",
+      "tag": "ZRC",
+      "team": "Honra Chequinell",
+      "number": 5,
+      "champ_pos": 17,
+      "skill": 0.77,
+      "aggression": 0.62,
+      "bike_id": "honra_rc321",
+      "livery_id": 1,
+      "livery_pattern": 4,
+      "colors": {
+        "primary": "#FFFFFF",
+        "sec1": "#008844",
+        "sec2": "#EE1122",
+        "sec3": "#FFCC00"
+      },
+      "is_player": false,
+      "country_code": "FR"
+    },
+    {
+      "id": "mir",
+      "name": "J. Miro",
+      "tag": "MRO",
+      "team": "Honra RCGP",
+      "number": 36,
+      "champ_pos": 18,
+      "skill": 0.73,
+      "aggression": 0.68,
+      "bike_id": "honra_rc321",
+      "livery_id": 1,
+      "livery_pattern": 1,
+      "colors": {
+        "primary": "#DD1122",
+        "sec1": "#0033AA",
+        "sec2": "#FFFFFF",
+        "sec3": "#00AA44"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    },
+    {
+      "id": "miller",
+      "name": "J. Millis",
+      "tag": "MLL",
+      "team": "Primer Omaha",
+      "number": 43,
+      "champ_pos": 19,
+      "skill": 0.72,
+      "aggression": 0.74,
+      "bike_id": "omaha_ym1_zz",
+      "livery_id": 3,
+      "livery_pattern": 2,
+      "colors": {
+        "primary": "#6611AA",
+        "sec1": "#EE1122",
+        "sec2": "#FFFFFF",
+        "sec3": "#111111"
+      },
+      "is_player": false,
+      "country_code": "AU"
+    },
+    {
+      "id": "rins",
+      "name": "A. Reno",
+      "tag": "RNO",
+      "team": "Monstruo Omaha",
+      "number": 42,
+      "champ_pos": 20,
+      "skill": 0.71,
+      "aggression": 0.56,
+      "bike_id": "omaha_ym1_zz",
+      "livery_id": 3,
+      "livery_pattern": 3,
+      "colors": {
+        "primary": "#0033AA",
+        "sec1": "#111111",
+        "sec2": "#00EE33",
+        "sec3": "#FFFFFF"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    },
+    {
+      "id": "razgatlioglu",
+      "name": "R. Toprioglu",
+      "tag": "RZG",
+      "team": "Primer Omaha",
+      "number": 7,
+      "champ_pos": 22,
+      "skill": 0.72,
+      "aggression": 0.75,
+      "bike_id": "omaha_ym1_zz",
+      "livery_id": 3,
+      "livery_pattern": 2,
+      "colors": {
+        "primary": "#6611AA",
+        "sec1": "#EE1122",
+        "sec2": "#FFFFFF",
+        "sec3": "#111111"
+      },
+      "is_player": false,
+      "country_code": "TR"
+    },
+    {
+      "id": "vinales",
+      "name": "M. Vinedos",
+      "tag": "VNL",
+      "team": "TKM Tecno4",
+      "number": 12,
+      "champ_pos": 23,
+      "skill": 0.78,
+      "aggression": 0.64,
+      "bike_id": "tkm_gp16_26",
+      "livery_id": 2,
+      "livery_pattern": 2,
+      "colors": {
+        "primary": "#002266",
+        "sec1": "#FF5500",
+        "sec2": "#FFFFFF",
+        "sec3": "#CC1122"
+      },
+      "is_player": false,
+      "country_code": "ES"
+    }
+  ]
+}

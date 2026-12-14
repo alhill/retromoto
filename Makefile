@@ -4,16 +4,7 @@ PYTHON := python3
 CORE_CFLAGS := -std=c11 -ffreestanding -mgeneral-regs-only -Wall -Wextra -Werror -Wpedantic -O2
 PC_CFLAGS := -std=c11 -Wall -Wextra -Werror -O2
 
-OFFICIAL_NAMES ?= 0
 RELEASE ?= 0
-ifeq ($(OFFICIAL_NAMES),1)
-  PC_CFLAGS += -DRM_OFFICIAL_NAMES=1
-  COMPILE_DATA_FLAGS := --official-names
-else
-  COMPILE_DATA_FLAGS :=
-endif
-
-NAMES_STAMP := build/.names_mode
 
 HAVE_SDL2_DEV := $(shell pkg-config --exists sdl2 2>/dev/null && echo 1 || echo 0)
 ifeq ($(HAVE_SDL2_DEV),1)
@@ -33,10 +24,6 @@ PC_OBJS := $(patsubst src/platform/pc/%.c,build/pc/%.o,$(PC_SRCS))
 
 all: data build/retromoto
 
-$(NAMES_STAMP): FORCE
-	@mkdir -p $(dir $@)
-	@echo "$(OFFICIAL_NAMES)" | cmp -s - $@ || echo "$(OFFICIAL_NAMES)" > $@
-
 ASSET_PNGS := $(wildcard assets/sprites/player/*.png) $(wildcard assets/sprites/rival/*.png) $(wildcard assets/backgrounds/*.png) $(wildcard assets/props/*.png)
 
 data: generated/static_data.h generated/static_data.c generated/static_sprites.h generated/static_sprites.c generated/version.h
@@ -52,9 +39,9 @@ generated/md_assets.h generated/md_assets.c: $(ASSET_PNGS) tools/compile_md_asse
 megadrive: data md-assets
 	docker run --rm --entrypoint make --user "$$(id -u):$$(id -g)" -v "$(CURDIR):/src" -w /src ghcr.io/stephane-d/sgdk:latest -f src/platform/megadrive/Makefile.sgdk
 
-generated/static_data.h generated/static_data.c: data/bikes.json data/pilots.json $(wildcard data/tracks/*.json) tools/compile_data.py $(NAMES_STAMP)
+generated/static_data.h generated/static_data.c: data/bikes.json data/pilots.json $(wildcard data/tracks/*.json) tools/compile_data.py
 	$(PYTHON) tools/compile_data.py --check
-	$(PYTHON) tools/compile_data.py --out-dir generated $(COMPILE_DATA_FLAGS)
+	$(PYTHON) tools/compile_data.py --out-dir generated
 
 generated/static_sprites.h generated/static_sprites.c: $(ASSET_PNGS) tools/compile_sprites.py
 	$(PYTHON) tools/compile_sprites.py --assets-dir assets --out-dir generated
@@ -69,7 +56,7 @@ build/core/static_sprites.o: generated/static_sprites.c generated/static_sprites
 	@mkdir -p $(dir $@)
 	$(CC) $(CORE_CFLAGS) -c generated/static_sprites.c -o $@
 
-build/pc/json_loader.o: src/platform/pc/json_loader.c $(CORE_HDRS) $(wildcard src/platform/pc/*.h) $(NAMES_STAMP)
+build/pc/json_loader.o: src/platform/pc/json_loader.c $(CORE_HDRS) $(wildcard src/platform/pc/*.h)
 	@mkdir -p $(dir $@)
 	$(CC) $(PC_CFLAGS) -c $< -o $@
 

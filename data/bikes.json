@@ -1,0 +1,89 @@
+{
+  "bikes": [
+    {
+      "id": "apricota_rsx26",
+      "name": "Apricota RSX-26",
+      "top_speed_kmh": 352.0,
+      "accel": 1.03,
+      "braking": 1.05,
+      "grip": 1.08,
+      "endurance": 102.0,
+      "gear_ratios": [
+        0.34,
+        0.5,
+        0.65,
+        0.79,
+        0.91,
+        1.0
+      ]
+    },
+    {
+      "id": "docuto_pg26",
+      "name": "Docuto PG26",
+      "top_speed_kmh": 356.0,
+      "accel": 1.06,
+      "braking": 1.04,
+      "grip": 1.04,
+      "endurance": 104.0,
+      "gear_ratios": [
+        0.34,
+        0.5,
+        0.65,
+        0.79,
+        0.91,
+        1.0
+      ]
+    },
+    {
+      "id": "tkm_gp16_26",
+      "name": "TKM GP16 26",
+      "top_speed_kmh": 351.0,
+      "accel": 1.02,
+      "braking": 1.02,
+      "grip": 0.96,
+      "endurance": 98.0,
+      "gear_ratios": [
+        0.34,
+        0.5,
+        0.65,
+        0.79,
+        0.91,
+        1.0
+      ]
+    },
+    {
+      "id": "honra_rc321",
+      "name": "Honra RC321",
+      "top_speed_kmh": 344.0,
+      "accel": 0.95,
+      "braking": 0.97,
+      "grip": 0.91,
+      "endurance": 96.0,
+      "gear_ratios": [
+        0.34,
+        0.5,
+        0.65,
+        0.79,
+        0.91,
+        1.0
+      ]
+    },
+    {
+      "id": "omaha_ym1_zz",
+      "name": "Omaha YM1-ZZ",
+      "top_speed_kmh": 339.0,
+      "accel": 0.91,
+      "braking": 0.94,
+      "grip": 0.92,
+      "endurance": 95.0,
+      "gear_ratios": [
+        0.34,
+        0.5,
+        0.65,
+        0.79,
+        0.91,
+        1.0
+      ]
+    }
+  ]
+}

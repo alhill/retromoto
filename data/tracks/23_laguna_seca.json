@@ -1,0 +1,238 @@
+{
+  "id": "laguna_seca",
+  "name": "Charco Desierto Raceway",
+  "gp_name": "BONUS: US DESERT",
+  "country_code": "US",
+  "lap_record": "1:20.554",
+  "real_length_m": 3602,
+  "laps_default": 3,
+  "surface": "dry",
+  "base_grip": 1.0,
+  "map_start_heading_deg": 74,
+  "segments": [
+    {
+      "label": "Turn 1 (Right)",
+      "length": 60.0,
+      "curve": 0.334,
+      "slope": 0.00718,
+      "grip_mod": 0.98,
+      "banking": 0.18
+    },
+    {
+      "label": "Turn 2 (Left)",
+      "length": 72.0,
+      "curve": -0.5234,
+      "slope": 0.00718,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "Straight 3",
+      "length": 36.0,
+      "curve": 0.0,
+      "slope": 0.00718,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 4 (Left)",
+      "length": 108.0,
+      "curve": -1.95,
+      "slope": 0.00718,
+      "grip_mod": 0.95,
+      "banking": -0.18
+    },
+    {
+      "label": "Turn 5 (Right)",
+      "length": 132.0,
+      "curve": 0.9372,
+      "slope": 0.00718,
+      "grip_mod": 0.98,
+      "banking": 0.18
+    },
+    {
+      "label": "Straight 6",
+      "length": 68.0,
+      "curve": 0.0,
+      "slope": 0.03718,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 7 (Right)",
+      "length": 80.0,
+      "curve": 1.1873,
+      "slope": 0.03718,
+      "grip_mod": 0.98,
+      "banking": 0.18
+    },
+    {
+      "label": "Straight 8",
+      "length": 36.0,
+      "curve": 0.0,
+      "slope": 0.03718,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 9 (Right)",
+      "length": 52.0,
+      "curve": 0.4252,
+      "slope": 0.03718,
+      "grip_mod": 0.98,
+      "banking": 0.18
+    },
+    {
+      "label": "Straight 10",
+      "length": 76.0,
+      "curve": 0.0,
+      "slope": 0.03718,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 11 (Left)",
+      "length": 80.0,
+      "curve": -1.523,
+      "slope": 0.03718,
+      "grip_mod": 0.95,
+      "banking": -0.18
+    },
+    {
+      "label": "Straight 12",
+      "length": 44.0,
+      "curve": 0.0,
+      "slope": 0.09718,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 13 (Left)",
+      "length": 40.0,
+      "curve": -0.0453,
+      "slope": 0.09718,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "Turn 14 (Left)",
+      "length": 88.0,
+      "curve": -0.6703,
+      "slope": 0.09718,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "Turn 15 (Left)",
+      "length": 28.0,
+      "curve": -0.6236,
+      "slope": 0.09718,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "Turn 16 (Left)",
+      "length": 100.0,
+      "curve": -0.006,
+      "slope": 0.09718,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "The Corkscrew (Right)",
+      "length": 44.0,
+      "curve": 0.4864,
+      "slope": -0.19282,
+      "grip_mod": 0.95,
+      "banking": 0.18
+    },
+    {
+      "label": "The Corkscrew (Left)",
+      "length": 52.0,
+      "curve": -1.7902,
+      "slope": -0.19282,
+      "grip_mod": 0.95,
+      "banking": -0.18
+    },
+    {
+      "label": "The Corkscrew (Right)",
+      "length": 60.0,
+      "curve": 1.1874,
+      "slope": -0.19282,
+      "grip_mod": 0.95,
+      "banking": 0.18
+    },
+    {
+      "label": "Turn 20 (Left)",
+      "length": 60.0,
+      "curve": -0.83,
+      "slope": -0.06282,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "Turn 21 (Left)",
+      "length": 44.0,
+      "curve": -1.8779,
+      "slope": -0.06282,
+      "grip_mod": 0.95,
+      "banking": -0.18
+    },
+    {
+      "label": "Straight 22",
+      "length": 52.0,
+      "curve": 0.0,
+      "slope": -0.06282,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 23 (Right)",
+      "length": 64.0,
+      "curve": 1.5276,
+      "slope": -0.06282,
+      "grip_mod": 0.95,
+      "banking": 0.18
+    },
+    {
+      "label": "Straight 24",
+      "length": 28.0,
+      "curve": 0.0,
+      "slope": -0.00982,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 25 (Left)",
+      "length": 56.0,
+      "curve": -0.0845,
+      "slope": -0.00982,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "Turn 26 (Left)",
+      "length": 64.0,
+      "curve": -1.8979,
+      "slope": -0.00982,
+      "grip_mod": 0.95,
+      "banking": -0.18
+    },
+    {
+      "label": "Straight 27",
+      "length": 104.0,
+      "curve": 0.0,
+      "slope": -0.00982,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 28 (Left)",
+      "length": 28.0,
+      "curve": -0.3788,
+      "slope": -0.00982,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    }
+  ]
+}

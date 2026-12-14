@@ -1,0 +1,190 @@
+{
+  "id": "spain_jerez",
+  "name": "Circuito Xiris",
+  "gp_name": "GP DE ESPAÑA",
+  "country_code": "ES",
+  "lap_record": "1:36.170",
+  "real_length_m": 4423,
+  "laps_default": 3,
+  "surface": "dry",
+  "base_grip": 1.0,
+  "map_start_heading_deg": 26,
+  "segments": [
+    {
+      "label": "Recta de Meta (Salida)",
+      "length": 120.0,
+      "curve": 0.0,
+      "slope": 0.04,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T1 Expo 92",
+      "length": 72.0,
+      "curve": 1.5555,
+      "slope": 0.0,
+      "grip_mod": 0.98,
+      "banking": 0.25
+    },
+    {
+      "label": "Recta Expo-Michelin",
+      "length": 56.0,
+      "curve": 0.0,
+      "slope": -0.06,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T2 Michelin",
+      "length": 68.0,
+      "curve": 1.7353,
+      "slope": 0.0,
+      "grip_mod": 0.95,
+      "banking": 0.22
+    },
+    {
+      "label": "T3-T4 Curvas Rapidas Izq",
+      "length": 68.0,
+      "curve": -1.4412,
+      "slope": 0.0,
+      "grip_mod": 0.98,
+      "banking": -0.25
+    },
+    {
+      "label": "Enlace Sito Pons",
+      "length": 128.0,
+      "curve": 0.0,
+      "slope": -0.0325,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T5 Sito Pons",
+      "length": 108.0,
+      "curve": 1.037,
+      "slope": 0.0,
+      "grip_mod": 0.95,
+      "banking": 0.2
+    },
+    {
+      "label": "Recta de Atras",
+      "length": 352.0,
+      "curve": 0.0,
+      "slope": 0.0,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T6 Dani Pedrosa (Dry Sack)",
+      "length": 100.0,
+      "curve": 1.54,
+      "slope": 0.0,
+      "grip_mod": 0.96,
+      "banking": 0.2
+    },
+    {
+      "label": "Salida Dry Sack",
+      "length": 76.0,
+      "curve": 0.0,
+      "slope": 0.0,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T7 Rapida Izquierda",
+      "length": 60.0,
+      "curve": -1.0,
+      "slope": 0.0,
+      "grip_mod": 0.98,
+      "banking": -0.15
+    },
+    {
+      "label": "Subida Aspar",
+      "length": 56.0,
+      "curve": 0.0,
+      "slope": 0.06,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T8 Jorge Martinez Aspar",
+      "length": 60.0,
+      "curve": -1.1333,
+      "slope": 0.0,
+      "grip_mod": 0.98,
+      "banking": -0.18
+    },
+    {
+      "label": "Enlace Nieto",
+      "length": 64.0,
+      "curve": 0.0,
+      "slope": 0.0,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T9 Angel Nieto - T10 Peluqui",
+      "length": 104.0,
+      "curve": 1.5192,
+      "slope": 0.0,
+      "grip_mod": 0.95,
+      "banking": 0.22
+    },
+    {
+      "label": "Recta Peluqui-Criville",
+      "length": 72.0,
+      "curve": 0.0,
+      "slope": 0.05,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T11 Alex Criville A",
+      "length": 32.0,
+      "curve": 1.40625,
+      "slope": 0.0,
+      "grip_mod": 0.95,
+      "banking": 0.1
+    },
+    {
+      "label": "T11 Alex Criville B",
+      "length": 32.0,
+      "curve": -1.40625,
+      "slope": 0.0,
+      "grip_mod": 0.95,
+      "banking": -0.1
+    },
+    {
+      "label": "T12 Ferrari",
+      "length": 64.0,
+      "curve": 1.46875,
+      "slope": 0.0,
+      "grip_mod": 0.97,
+      "banking": 0.2
+    },
+    {
+      "label": "Bajada Lorenzo",
+      "length": 96.0,
+      "curve": 0.0,
+      "slope": -0.0725,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "T13 Jorge Lorenzo",
+      "length": 96.0,
+      "curve": -1.6875,
+      "slope": 0.0,
+      "grip_mod": 0.94,
+      "banking": -0.15
+    },
+    {
+      "label": "Recta de Meta (Entrada)",
+      "length": 68.0,
+      "curve": 0.0,
+      "slope": 0.04,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    }
+  ]
+}

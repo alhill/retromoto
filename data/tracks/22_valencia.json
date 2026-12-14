@@ -1,0 +1,238 @@
+{
+  "id": "valencia",
+  "name": "Circuito R. Turmoil",
+  "gp_name": "GP DE VALENCIA",
+  "country_code": "ES",
+  "lap_record": "1:28.931",
+  "real_length_m": 4005,
+  "laps_default": 3,
+  "surface": "dry",
+  "base_grip": 1.0,
+  "map_start_heading_deg": 100,
+  "segments": [
+    {
+      "label": "Turn 1 (Left)",
+      "length": 16.0,
+      "curve": -0.5334,
+      "slope": 0.00116,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 2",
+      "length": 164.0,
+      "curve": 0.0,
+      "slope": 0.00386,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 3 (Left)",
+      "length": 56.0,
+      "curve": -1.3421,
+      "slope": 0.00636,
+      "grip_mod": 0.96,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 4",
+      "length": 108.0,
+      "curve": 0.0,
+      "slope": 0.00866,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 5 (Left)",
+      "length": 84.0,
+      "curve": -1.9431,
+      "slope": 0.01056,
+      "grip_mod": 0.96,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 6",
+      "length": 16.0,
+      "curve": 0.0,
+      "slope": 0.01196,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 7 (Left)",
+      "length": 48.0,
+      "curve": -1.0959,
+      "slope": 0.01286,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 8",
+      "length": 8.0,
+      "curve": 0.0,
+      "slope": 0.01316,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 9 (Right)",
+      "length": 60.0,
+      "curve": 1.6269,
+      "slope": 0.01286,
+      "grip_mod": 0.96,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 10",
+      "length": 12.0,
+      "curve": 0.0,
+      "slope": 0.01196,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 11 (Right)",
+      "length": 68.0,
+      "curve": 1.9017,
+      "slope": 0.01056,
+      "grip_mod": 0.96,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 12",
+      "length": 60.0,
+      "curve": 0.0,
+      "slope": 0.00866,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 13 (Left)",
+      "length": 68.0,
+      "curve": -1.7968,
+      "slope": 0.00636,
+      "grip_mod": 0.96,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 14",
+      "length": 92.0,
+      "curve": 0.0,
+      "slope": 0.00386,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 15 (Left)",
+      "length": 44.0,
+      "curve": -0.4224,
+      "slope": 0.00116,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 16",
+      "length": 32.0,
+      "curve": 0.0,
+      "slope": -0.00154,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 17 (Left)",
+      "length": 84.0,
+      "curve": -1.7204,
+      "slope": -0.00404,
+      "grip_mod": 0.96,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 18",
+      "length": 12.0,
+      "curve": 0.0,
+      "slope": -0.00634,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 19 (Left)",
+      "length": 44.0,
+      "curve": -0.9698,
+      "slope": -0.00824,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Turn 20 (Right)",
+      "length": 116.0,
+      "curve": 1.8706,
+      "slope": -0.00964,
+      "grip_mod": 0.96,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 21",
+      "length": 92.0,
+      "curve": 0.0,
+      "slope": -0.01054,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 22 (Right)",
+      "length": 36.0,
+      "curve": 1.8247,
+      "slope": -0.01084,
+      "grip_mod": 0.96,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 23",
+      "length": 4.0,
+      "curve": 0.0,
+      "slope": -0.01054,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 24 (Left)",
+      "length": 236.0,
+      "curve": -1.0679,
+      "slope": -0.00964,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Straight 25",
+      "length": 116.0,
+      "curve": 0.0,
+      "slope": -0.00824,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    },
+    {
+      "label": "Turn 26 (Left)",
+      "length": 16.0,
+      "curve": -0.6525,
+      "slope": -0.00634,
+      "grip_mod": 0.98,
+      "banking": -0.16
+    },
+    {
+      "label": "Turn 27 (Right)",
+      "length": 12.0,
+      "curve": 1.7136,
+      "slope": -0.00404,
+      "grip_mod": 0.96,
+      "banking": 0.16
+    },
+    {
+      "label": "Straight 28",
+      "length": 4.0,
+      "curve": 0.0,
+      "slope": -0.00154,
+      "grip_mod": 1.0,
+      "banking": 0.0
+    }
+  ]
+}

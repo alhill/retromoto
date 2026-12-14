@@ -64,9 +64,6 @@ def validate_bikes(data: dict[str, Any]) -> list[dict[str, Any]]:
         seen_ids.add(bid)
         if not isinstance(name, str) or not name or len(name) >= 24:
             raise ValueError(f"Bike '{bid}' invalid name")
-        name_free = b.get("name_free")
-        if name_free is not None and (not isinstance(name_free, str) or not name_free or len(name_free) >= 24):
-            raise ValueError(f"Bike '{bid}' invalid name_free")
 
         top = float(b["top_speed_kmh"])
         accel = float(b["accel"])
@@ -118,15 +115,6 @@ def validate_pilots(data: dict[str, Any], bike_ids: dict[str, int]) -> list[dict
             raise ValueError(f"Pilot '{pid}' tag must be 3 chars")
         if not isinstance(team, str) or len(team) >= 24:
             raise ValueError(f"Pilot '{pid}' team invalid")
-        name_free = p.get("name_free")
-        if name_free is not None and (not isinstance(name_free, str) or not name_free or len(name_free) >= 24):
-            raise ValueError(f"Pilot '{pid}' invalid name_free")
-        tag_free = p.get("tag_free")
-        if tag_free is not None and (not isinstance(tag_free, str) or len(tag_free) != 3):
-            raise ValueError(f"Pilot '{pid}' tag_free must be 3 chars")
-        team_free = p.get("team_free")
-        if team_free is not None and (not isinstance(team_free, str) or len(team_free) >= 24):
-            raise ValueError(f"Pilot '{pid}' team_free invalid")
         cc = p.get("country_code")
         if cc is not None and (not isinstance(cc, str) or not (2 <= len(cc) <= 3)):
             raise ValueError(f"Pilot '{pid}' country_code invalid")
@@ -169,9 +157,6 @@ def validate_track(data: dict[str, Any]) -> dict[str, Any]:
         raise ValueError("Track invalid id")
     if not isinstance(name, str) or not name or len(name) >= 32:
         raise ValueError(f"Track '{tid}' invalid name")
-    name_free = data.get("name_free")
-    if name_free is not None and (not isinstance(name_free, str) or not name_free or len(name_free) >= 32):
-        raise ValueError(f"Track '{tid}' invalid name_free")
     if surface not in ("dry", "wet"):
         raise ValueError(f"Track '{tid}' surface must be 'dry' or 'wet'")
     if not (0.3 <= base_grip <= 1.5):
@@ -218,7 +203,6 @@ def validate_track(data: dict[str, Any]) -> dict[str, Any]:
     return {
         "id": tid,
         "name": name,
-        "name_free": name_free if name_free is not None else name,
         "gp_name": str(gp_name)[:27],
         "country_code": str(cc)[:3],
         "lap_record": str(lap_rec)[:11],
@@ -240,7 +224,6 @@ def emit_static_c(
     pilots: list[dict[str, Any]],
     bike_ids: dict[str, int],
     tracks: list[dict[str, Any]],
-    official_names: bool = False,
 ) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     h_path = out_dir / "static_data.h"
@@ -275,7 +258,7 @@ extern const RmTrackDef g_rm_static_tracks[RM_STATIC_TRACK_COUNT];
     ]
     for idx, b in enumerate(bikes):
         ratios = ", ".join(str(to_fx16(float(r))) for r in b["gear_ratios"])
-        bike_name = b["name"] if official_names else b.get("name_free", b["name"])
+        bike_name = b["name"]
         lines.append("    {")
         lines.append(f'        .id = "{c_escape(b["id"])}",')
         lines.append(f'        .name = "{c_escape(bike_name)}",')
@@ -296,9 +279,9 @@ extern const RmTrackDef g_rm_static_tracks[RM_STATIC_TRACK_COUNT];
         c_s1 = hex_to_md_cram(cols.get("sec1", "#FFFFFF"))
         c_s2 = hex_to_md_cram(cols.get("sec2", "#1A1A1A"))
         c_s3 = hex_to_md_cram(cols.get("sec3", "#FFCC00"))
-        pilot_name = p["name"] if official_names else p.get("name_free", p["name"])
-        pilot_tag = p["tag"] if official_names else p.get("tag_free", p["tag"])
-        pilot_team = p.get("team", "Indep") if official_names else p.get("team_free", p.get("team", "Indep"))
+        pilot_name = p["name"]
+        pilot_tag = p["tag"]
+        pilot_team = p.get("team", "Indep")
         lines.append("    {")
         lines.append(f'        .id = "{c_escape(p["id"])}",')
         lines.append(f'        .name = "{c_escape(pilot_name)}",')
@@ -339,7 +322,7 @@ extern const RmTrackDef g_rm_static_tracks[RM_STATIC_TRACK_COUNT];
     lines.append("const RmTrackDef g_rm_static_tracks[RM_STATIC_TRACK_COUNT] = {")
     for t_idx, t in enumerate(tracks):
         surf = "RM_SURFACE_WET" if t["surface"] == "wet" else "RM_SURFACE_DRY"
-        track_name = t["name"] if official_names else t.get("name_free", t["name"])
+        track_name = t["name"]
         lines.append("    {")
         lines.append(f'        .id = "{c_escape(t["id"])}",')
         lines.append(f'        .name = "{c_escape(track_name)}",')
@@ -366,11 +349,6 @@ def main() -> int:
     parser.add_argument("--data-dir", default="data", help="Input data directory")
     parser.add_argument("--out-dir", default="generated", help="Output C directory")
     parser.add_argument("--check", action="store_true", help="Validate only, do not write files")
-    parser.add_argument(
-        "--official-names",
-        action="store_true",
-        help="Use official names instead of copyright-free parody names",
-    )
     args = parser.parse_args()
 
     data_dir = Path(args.data_dir)
@@ -401,7 +379,6 @@ def main() -> int:
             pilots,
             bike_ids,
             tracks,
-            official_names=args.official_names,
         )
         print(f"[OK] generated {args.out_dir}/static_data.h and {args.out_dir}/static_data.c")
 

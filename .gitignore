@@ -1,10 +1,11 @@
-# Private game data (pilots, bikes, tracks)
-data/
+# Private game data with real/copyrighted names
+data_copyright/
 
-# Build & generated artifacts
+# Build, release & generated artifacts
 build/
 generated/
 out/
+release/
 saves/
 
 # OS / editor noise

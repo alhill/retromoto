@@ -19,7 +19,7 @@ static inline void rm_sdl_unload(RmSdlApi *api) {
     (void)api;
 }
 
-#define RM_SDL_CALL(api, fn, ...) fn(__VA_ARGS__)
+#define RM_SDL_CALL(api, fn, ...) ((void)(api), SDL_##fn(__VA_ARGS__))
 
 #else /* Dynamic dlopen binding against libSDL2-2.0.so.0 */
 
