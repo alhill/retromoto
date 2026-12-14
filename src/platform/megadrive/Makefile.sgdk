@@ -1,0 +1,35 @@
+# Native Sega Mega Drive ROM Makefile (SGDK)
+# Usage:
+#   make -f src/platform/megadrive/Makefile.sgdk
+
+GDK ?= /sgdk
+ROM_OUT_DIR := build/megadrive
+
+MD_SRCS := src/core/fixed.c \
+           src/core/track.c \
+           src/core/physics.c \
+           src/core/ai.c \
+           src/core/sprites.c \
+           src/core/game.c \
+           generated/static_data.c \
+           generated/md_assets.c \
+           src/platform/megadrive/vdp_render_md.c \
+           src/platform/megadrive/audio_md.c \
+           src/platform/megadrive/main_md.c
+
+MD_FLAGS := -std=c11 -ffreestanding -DRM_SGDK_BUILD -DRM_NO_SOFT_RENDER -DRM_STATIC_TRACK_ROM
+
+.PHONY: all debug
+
+all:
+	@mkdir -p $(ROM_OUT_DIR) $(ROM_OUT_DIR)/boot
+	$(MAKE) -f $(GDK)/makefile.gen release SRC=$(ROM_OUT_DIR)/boot SRC_C="$(MD_SRCS)" EXTRA_FLAGS="$(MD_FLAGS)"
+	@cp out/rom.bin $(ROM_OUT_DIR)/retromoto.bin
+	@cp out/rom.out $(ROM_OUT_DIR)/rom.out
+	@echo "[OK] Mega Drive ROM built: $(ROM_OUT_DIR)/retromoto.bin"
+
+debug:
+	@mkdir -p $(ROM_OUT_DIR) $(ROM_OUT_DIR)/boot
+	$(MAKE) -f $(GDK)/makefile.gen debug SRC=$(ROM_OUT_DIR)/boot SRC_C="$(MD_SRCS)" EXTRA_FLAGS="$(MD_FLAGS)"
+	@cp out/rom.bin $(ROM_OUT_DIR)/retromoto.bin
+	@cp out/rom.out $(ROM_OUT_DIR)/rom.out

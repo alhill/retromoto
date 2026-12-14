@@ -1,0 +1,14 @@
+# Private game data (pilots, bikes, tracks)
+data/
+
+# Build & generated artifacts
+build/
+generated/
+out/
+saves/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
